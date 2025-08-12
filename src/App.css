@@ -1,0 +1,33 @@
+.poster {
+  display: block;      /* Forces each image to take full width line */
+  margin-bottom: 1rem; /* Space between posters */
+}
+
+
+.poster--sm {
+  width: 100px;
+}
+
+.poster--md {
+  width: 200px;
+}
+
+.poster--lg {
+  width: 300px;
+}
+
+.movie-list {
+  display: flex;
+  flex-direction: column; /* movies in a vertical list */
+  gap: 20px;
+}
+
+.movie-card {
+  border: 1px solid #ccc;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  max-width: 250px;
+}
